@@ -1,0 +1,12 @@
+{
+  "name": "khan-co-ecommerce-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/run-browser-tests.cjs",
+    "test:install-browser": "playwright-core install --only-shell chromium"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.0"
+  }
+}
