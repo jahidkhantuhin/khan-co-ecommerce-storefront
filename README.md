@@ -4,6 +4,12 @@ A polished, responsive ecommerce storefront built with HTML, CSS, and vanilla Ja
 
 > **Demo project:** This is a browser-only storefront. It does not connect to a real inventory, payment provider, account system, or order-processing backend.
 
+## Product tour
+
+![Khan & Co. product tour showing the storefront, checkout, sample orders, and delivery tracking](docs/media/storefront-overview.gif)
+
+[Browse the full-page screenshots](docs/media/screenshots), including all 42 catalog items, the empty bag, and the Jasmine test runner.
+
 ## Features
 
 - Responsive storefront with product search and category filters
